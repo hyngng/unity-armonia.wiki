@@ -1,4 +1,4 @@
-## **게임 '행선지' 관련 참조 문서**
+## **게임 '행선지' 관련 참조 페이지**
 
 - [게임 기획 과정](https://hyngng.github.io/posts/armonia-planning/) 
 - [첫 번째 개발기](https://hyngng.github.io/posts/armonia-developing-first/)
